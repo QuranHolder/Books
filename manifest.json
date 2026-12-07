@@ -732,6 +732,20 @@
     "ayahCount": 6210
   },
   {
+    "id": "munir",
+    "name": "التفسير المنير في العقيدة والشريعة والمنهج",
+    "author": "وهبة الزحيلي",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 21,
+    "sizeKB": 23723,
+    "sizeFormatted": "23.2 MB",
+    "ayahCount": 6236,
+    "englishName": "Al-Tafsir Al-Munir",
+    "englishAuthor": "Wahbah Al-Zuhayli"
+  },
+  {
     "id": "makhloof",
     "name": "صفوة البيان لمعاني القرآن",
     "author": "حسنين محمد مخلوف",
