@@ -746,6 +746,48 @@
     "englishAuthor": "Wahbah Al-Zuhayli"
   },
   {
+    "id": "tarifi",
+    "name": "التفسير والبيان لأحكام القرآن",
+    "author": "عبد العزيز بن مرزوق الطريفي",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 21,
+    "sizeKB": 5796,
+    "sizeFormatted": "5.7 MB",
+    "ayahCount": 749,
+    "englishName": "Al-Tafsir wal-Bayan li-Ahkam Al-Quran",
+    "englishAuthor": "Abdulaziz bin Marzuq Al-Tarifi"
+  },
+  {
+    "id": "hidayat",
+    "name": "موسوعة الهدايات القرآنية",
+    "author": "كرسي الهدايات القرآنية — جامعة أم القرى",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 21,
+    "sizeKB": 88162,
+    "sizeFormatted": "86.1 MB",
+    "ayahCount": 6236,
+    "englishName": "Encyclopedia of Quranic Guidance (Hidayat Al-Quran)",
+    "englishAuthor": "Chair of Quranic Guidance — Umm Al-Qura University"
+  },
+  {
+    "id": "tadabbur",
+    "name": "القرآن – تدبّر وعمل",
+    "author": "مركز المنهاج للإشراف والتدريب التربوي",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 21,
+    "sizeKB": 4750,
+    "sizeFormatted": "4.6 MB",
+    "ayahCount": 6236,
+    "englishName": "Al-Quran: Tadabbur wa Amal",
+    "englishAuthor": "Al-Minhaj Center for Educational Supervision & Training"
+  },
+  {
     "id": "makhloof",
     "name": "صفوة البيان لمعاني القرآن",
     "author": "حسنين محمد مخلوف",
