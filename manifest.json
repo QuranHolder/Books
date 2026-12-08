@@ -36,18 +36,6 @@
     "ayahCount": 6211
   },
   {
-    "id": "katheer",
-    "name": "تفسير ابن كثير",
-    "author": "إسماعيل بن عمر بن كثير القرشي الدمشقي",
-    "category": "tafsir",
-    "isBundled": false,
-    "defaultActive": false,
-    "priority": 4,
-    "sizeKB": 15168,
-    "sizeFormatted": "14.8 MB",
-    "ayahCount": 6236
-  },
-  {
     "id": "tabary",
     "name": "تفسير الطبري",
     "author": "محمد بن جرير الطبري",
@@ -82,18 +70,6 @@
     "sizeKB": 7617,
     "sizeFormatted": "7.4 MB",
     "ayahCount": 6236
-  },
-  {
-    "id": "tanweer",
-    "name": "التحرير والتنوير",
-    "author": "محمد الطاهر ابن عاشور",
-    "category": "tafsir",
-    "isBundled": false,
-    "defaultActive": false,
-    "priority": 8,
-    "sizeKB": 27781,
-    "sizeFormatted": "27.1 MB",
-    "ayahCount": 6079
   },
   {
     "id": "waseet",
@@ -168,18 +144,6 @@
     "ayahCount": 1672
   },
   {
-    "id": "juzay",
-    "name": "التسهيل لعلوم التنزيل",
-    "author": "محمد بن أحمد بن جزي الكلبي أبو القاسم",
-    "category": "tafsir",
-    "isBundled": false,
-    "defaultActive": false,
-    "priority": 15,
-    "sizeKB": 3201,
-    "sizeFormatted": "3.1 MB",
-    "ayahCount": 2638
-  },
-  {
     "id": "aldur",
     "name": "الدر المصون",
     "author": "أبو العباس أحمد بن يوسف بن عبد الدائم المعروف بالسَّمِين الحَلَبِي",
@@ -241,7 +205,7 @@
   },
   {
     "id": "ibn-aashoor",
-    "name": "التحرير والتنوير - نسخة أحدث",
+    "name": "التحرير والتنوير",
     "author": "الطاهر بن عاشور",
     "category": "tafsir",
     "isBundled": false,
@@ -253,7 +217,7 @@
   },
   {
     "id": "katheer_new",
-    "name": "تفسير ابن كثير - نسخةأحدث",
+    "name": "تفسير ابن كثير",
     "author": "الحافظ إسماعيل بن كثير",
     "category": "tafsir",
     "isBundled": false,
@@ -397,7 +361,7 @@
   },
   {
     "id": "jezzy",
-    "name": "التسهيل لعلوم التنزيل - نسخة أحدث",
+    "name": "التسهيل لعلوم التنزيل",
     "author": "محمد بن أحمد بن جزي الكلبي أبو القاسم",
     "category": "tafsir",
     "isBundled": false,
