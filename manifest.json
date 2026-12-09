@@ -752,6 +752,24 @@
     "englishAuthor": "Al-Minhaj Center for Educational Supervision & Training"
   },
   {
+    "id": "balaghi",
+    "name": "موسوعة التفسير البلاغي",
+    "author": "مجمع القرآن الكريم بالشارقة",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 157,
+    "sizeKB": 164766,
+    "sizeFormatted": "160.9 MB",
+    "ayahCount": 5837,
+    "parts": 10,
+    "englishName": "Encyclopedia of Rhetorical Interpretation",
+    "englishAuthor": "Holy Quran Academy in Sharjah",
+    "sourceName": "مجمع القرآن الكريم بالشارقة",
+    "sourceUrl": "https://holyquran.shj.ae/publications/rhetorical-interpretation",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": "makhloof",
     "name": "صفوة البيان لمعاني القرآن",
     "author": "حسنين محمد مخلوف",
