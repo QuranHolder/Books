@@ -1,9 +1,22 @@
 {
-  "version": 1796679539,
-  "updatedAt": "2026-12-07 23:38:59",
+  "version": 1797083821,
+  "updatedAt": "2026-12-12 15:57:01",
   "tables": {
+    "Asbahanitjwid": 604,
+    "hafs": 604,
+    "libya": 604,
     "madina": 604,
+    "madinaold1": 604,
+    "oldMadina": 604,
     "shmrly": 522,
-    "shmrlyut": 522
+    "shmrly10": 522,
+    "shmrlyDoc": 522,
+    "shmrlyT": 522,
+    "shmrly_nahas_hafs_qasr": 522,
+    "shmrly_nahas_kisaikhalaf": 522,
+    "shmrlyut": 522,
+    "tjwid": 604,
+    "tjwidwarshazrak": 604,
+    "warshkf": 604
   }
 }
