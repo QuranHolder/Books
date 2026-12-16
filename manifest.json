@@ -45,7 +45,8 @@
     "priority": 5,
     "sizeKB": 34699,
     "sizeFormatted": "33.9 MB",
-    "ayahCount": 6187
+    "ayahCount": 6187,
+    "parts": 3
   },
   {
     "id": "qortoby",
@@ -57,7 +58,8 @@
     "priority": 6,
     "sizeKB": 19466,
     "sizeFormatted": "19.0 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 2
   },
   {
     "id": "baghawy",
@@ -81,7 +83,8 @@
     "priority": 9,
     "sizeKB": 18671,
     "sizeFormatted": "18.2 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 2
   },
   {
     "id": "zadmaseer",
@@ -93,7 +96,8 @@
     "priority": 10,
     "sizeKB": 29990,
     "sizeFormatted": "29.3 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 3
   },
   {
     "id": "jlalin",
@@ -141,7 +145,8 @@
     "priority": 14,
     "sizeKB": 16611,
     "sizeFormatted": "16.2 MB",
-    "ayahCount": 1672
+    "ayahCount": 1672,
+    "parts": 2
   },
   {
     "id": "aldur",
@@ -165,7 +170,8 @@
     "priority": 17,
     "sizeKB": 46555,
     "sizeFormatted": "45.5 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 4
   },
   {
     "id": "aljasas",
@@ -201,7 +207,8 @@
     "priority": 18,
     "sizeKB": 92861,
     "sizeFormatted": "90.7 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 7
   },
   {
     "id": "ibn-aashoor",
@@ -213,7 +220,8 @@
     "priority": 18,
     "sizeKB": 77124,
     "sizeFormatted": "75.3 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 6
   },
   {
     "id": "katheer_new",
@@ -225,7 +233,8 @@
     "priority": 18,
     "sizeKB": 87248,
     "sizeFormatted": "85.2 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 7
   },
   {
     "id": "aysar",
@@ -237,7 +246,8 @@
     "priority": 19,
     "sizeKB": 33838,
     "sizeFormatted": "33.0 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 3
   },
   {
     "id": "qotb",
@@ -249,7 +259,8 @@
     "priority": 20,
     "sizeKB": 15363,
     "sizeFormatted": "15.0 MB",
-    "ayahCount": 6193
+    "ayahCount": 6193,
+    "parts": 2
   },
   {
     "id": "montakhab",
@@ -297,7 +308,8 @@
     "priority": 21,
     "sizeKB": 90643,
     "sizeFormatted": "88.5 MB",
-    "ayahCount": 6235
+    "ayahCount": 6235,
+    "parts": 7
   },
   {
     "id": "wahidy",
@@ -333,7 +345,8 @@
     "priority": 21,
     "sizeKB": 16449,
     "sizeFormatted": "16.1 MB",
-    "ayahCount": 4515
+    "ayahCount": 4515,
+    "parts": 2
   },
   {
     "id": "alez",
@@ -357,7 +370,8 @@
     "priority": 21,
     "sizeKB": 26079,
     "sizeFormatted": "25.5 MB",
-    "ayahCount": 3596
+    "ayahCount": 3596,
+    "parts": 2
   },
   {
     "id": "jezzy",
@@ -405,7 +419,8 @@
     "priority": 21,
     "sizeKB": 22757,
     "sizeFormatted": "22.2 MB",
-    "ayahCount": 6197
+    "ayahCount": 6197,
+    "parts": 2
   },
   {
     "id": "samarqandy",
@@ -489,7 +504,8 @@
     "priority": 21,
     "sizeKB": 25398,
     "sizeFormatted": "24.8 MB",
-    "ayahCount": 6006
+    "ayahCount": 6006,
+    "parts": 2
   },
   {
     "id": "naisabory",
@@ -525,7 +541,8 @@
     "priority": 21,
     "sizeKB": 51347,
     "sizeFormatted": "50.1 MB",
-    "ayahCount": 6118
+    "ayahCount": 6118,
+    "parts": 4
   },
   {
     "id": "eejy",
@@ -549,7 +566,8 @@
     "priority": 21,
     "sizeKB": 16591,
     "sizeFormatted": "16.2 MB",
-    "ayahCount": 6222
+    "ayahCount": 6222,
+    "parts": 2
   },
   {
     "id": "sood",
@@ -597,7 +615,8 @@
     "priority": 21,
     "sizeKB": 42172,
     "sizeFormatted": "41.2 MB",
-    "ayahCount": 6187
+    "ayahCount": 6187,
+    "parts": 3
   },
   {
     "id": "seddiq",
@@ -609,7 +628,8 @@
     "priority": 21,
     "sizeKB": 17872,
     "sizeFormatted": "17.5 MB",
-    "ayahCount": 6214
+    "ayahCount": 6214,
+    "parts": 2
   },
   {
     "id": "qasimi",
@@ -621,7 +641,8 @@
     "priority": 21,
     "sizeKB": 17744,
     "sizeFormatted": "17.3 MB",
-    "ayahCount": 6006
+    "ayahCount": 6006,
+    "parts": 2
   },
   {
     "id": "darwazeh",
@@ -633,7 +654,8 @@
     "priority": 21,
     "sizeKB": 35215,
     "sizeFormatted": "34.4 MB",
-    "ayahCount": 6174
+    "ayahCount": 6174,
+    "parts": 3
   },
   {
     "id": "qattan",
@@ -657,7 +679,8 @@
     "priority": 21,
     "sizeKB": 16967,
     "sizeFormatted": "16.6 MB",
-    "ayahCount": 6150
+    "ayahCount": 6150,
+    "parts": 2
   },
   {
     "id": "amir",
@@ -693,7 +716,8 @@
     "priority": 21,
     "sizeKB": 22773,
     "sizeFormatted": "22.2 MB",
-    "ayahCount": 6210
+    "ayahCount": 6210,
+    "parts": 2
   },
   {
     "id": "munir",
@@ -707,7 +731,8 @@
     "sizeFormatted": "23.2 MB",
     "ayahCount": 6236,
     "englishName": "Al-Tafsir Al-Munir",
-    "englishAuthor": "Wahbah Al-Zuhayli"
+    "englishAuthor": "Wahbah Al-Zuhayli",
+    "parts": 2
   },
   {
     "id": "tarifi",
@@ -735,7 +760,8 @@
     "sizeFormatted": "86.1 MB",
     "ayahCount": 6236,
     "englishName": "Encyclopedia of Quranic Guidance (Hidayat Al-Quran)",
-    "englishAuthor": "Chair of Quranic Guidance — Umm Al-Qura University"
+    "englishAuthor": "Chair of Quranic Guidance — Umm Al-Qura University",
+    "parts": 7
   },
   {
     "id": "tadabbur",
@@ -827,7 +853,8 @@
     "priority": 22,
     "sizeKB": 16988,
     "sizeFormatted": "16.6 MB",
-    "ayahCount": 6236
+    "ayahCount": 6236,
+    "parts": 2
   },
   {
     "id": "nozol",
