@@ -796,6 +796,28 @@
     "addedAt": "2026-12-09"
   },
   {
+    "id": "waqafat",
+    "name": "الوقفات التدبرية",
+    "author": "الموسوعة القرآنية — Quranpedia.net",
+    "category": "tafsir",
+    "isBundled": false,
+    "defaultActive": false,
+    "priority": 158,
+    "sizeKB": 45232,
+    "sizeFormatted": "44.2 MB",
+    "ayahCount": 5653,
+    "parts": 3,
+    "disableGrouping": true,
+    "englishName": "Contemplative Reflections (Waqafat Tadabburiyyah)",
+    "englishAuthor": "Quranpedia — OsoulCenter",
+    "sourceName": "الموسوعة القرآنية (quranpedia.net)",
+    "sourceUrl": "https://quranpedia.net",
+    "version": "2026-12-19",
+    "direction": "rtl",
+    "languageCode": "ar",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": "makhloof",
     "name": "صفوة البيان لمعاني القرآن",
     "author": "حسنين محمد مخلوف",
