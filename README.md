@@ -21,3 +21,8 @@
 | `nasekh` | `nasekh.json` | `https://quranpedia.net/dumps/nasekh-book-2391.json.gz` | `2026-08-10` | `7578044ff1c6e5d3d7c00fb11711d4c20f5f88819af1c94d8602781a10e2ba27` |
 | `mojtaba` | `mojtaba.json` | `https://quranpedia.net/dumps/e3rab-book-180.json.gz` | `2026-08-10` | `db229aa96e433c50fa87b2cb135649314c682d5039547ec8936201d68d9fa0e2` |
 | `tibyan` | `tibyan.json` | `https://quranpedia.net/dumps/e3rab-book-309.json.gz` | `2026-08-10` | `d1a6f7750c011e7903b59066a901850dcd9a2d183aba3b87089c69bb778546b6` |
+| `sayings` | `sayings_p1.json` .. `sayings_p4.json` | `https://quranpedia.net/dumps/sayings.json.gz` | `2026-12-19` | `c4a77bc948133feab86b1754d851bb9d62d14343a7810e1757de2435108f4e41` |
+| `ibn_abi_hatim` | `ibn_abi_hatim_p1.json` .. `ibn_abi_hatim_p2.json` | `https://quranpedia.net/dumps/tafsir-book-149.json.gz` | `2026-08-10` | `ca2c29ecbd490672c12caaf8b56d65a36798939dff9df0c527bb0362414ef135` |
+| `samani` | `samani.json` | `https://quranpedia.net/dumps/tafsir-book-134.json.gz` | `2026-08-10` | `df80fa46ab1a0629cb813e107de22069bd6ba747ad561fef1365d11e1c579e94` |
+| `basiit` | `basiit_p1.json` .. `basiit_p3.json` | `https://quranpedia.net/dumps/tafsir-book-475.json.gz` | `2026-08-10` | `855734da6b5a5aebfce8d7ab183f0e024359e1ceda401b98760e2ed8eab8a6f3` |
+| `ruh_albayan` | `ruh_albayan_p1.json` .. `ruh_albayan_p4.json` | `https://quranpedia.net/dumps/tafsir-book-336.json.gz` | `2026-08-10` | `4537c3f62f554674374516efc6c478b26aa91822d3e88e4a6e0a97649b9635ac` |
