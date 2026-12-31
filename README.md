@@ -26,3 +26,12 @@
 | `samani` | `samani.json` | `https://quranpedia.net/dumps/tafsir-book-134.json.gz` | `2026-08-10` | `df80fa46ab1a0629cb813e107de22069bd6ba747ad561fef1365d11e1c579e94` |
 | `basiit` | `basiit_p1.json` .. `basiit_p3.json` | `https://quranpedia.net/dumps/tafsir-book-475.json.gz` | `2026-08-10` | `855734da6b5a5aebfce8d7ab183f0e024359e1ceda401b98760e2ed8eab8a6f3` |
 | `ruh_albayan` | `ruh_albayan_p1.json` .. `ruh_albayan_p4.json` | `https://quranpedia.net/dumps/tafsir-book-336.json.gz` | `2026-08-10` | `4537c3f62f554674374516efc6c478b26aa91822d3e88e4a6e0a97649b9635ac` |
+
+### تفسير الشيخ محمد راتب النابلسي (`nabulsi.com`)
+- **المصدر:** موسوعة النابلسي للعلوم الإسلامية — [nabulsi.com](https://nabulsi.com) (`© وقف لله تعالى`)
+- **إصدار الاستخلاص:** `2027-01-01`
+
+| المعرّف | الملف | السور / الدروس | المفاتيح | الحجم |
+| --- | --- | :---: | :---: | :---: |
+| `nabulsi_mokhtasar` | `nabulsi_mokhtasar.json` | 99 سورة / 598 درساً | 564 | 9.5 MB |
+| `nabulsi_mutawal` | `nabulsi_mutawal_p1.json` .. `nabulsi_mutawal_p4.json` | 114 سورة / 1,182 درساً | 1,108 | 59.6 MB |
