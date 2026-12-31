@@ -1,9 +1,10 @@
 {
-  "version": 1798494327,
-  "updatedAt": "2026-12-28 23:45:27",
+  "version": 1798725600,
+  "updatedAt": "2026-12-31 16:00:00",
   "tables": {
     "madina": 604,
     "shmrly": 522,
-    "shmrlyut": 522
+    "shmrlyut": 522,
+    "shmrly_new": 522
   }
 }
